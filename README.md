@@ -1,3 +1,3 @@
 # LaboratorioGitBasico
 Ejercicio en clase
-Nuevo
+Nueva linea de código
